@@ -46,3 +46,5 @@ JavaScript, HTML, CSS, Electron e Python (scripts de build).
 ## Licença
 
 Consulte [LICENSE.md](./LICENSE.md) e [THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md). Projeto independente de fã, sem vínculo oficial com os detentores da marca Shadowrun.
+
+**Autor:** [Pedro Moreira de Souza](https://github.com/PedroM-K) — versão mais recente com nuvem disponível em [Shadowrun-Anarchy-Cloud](https://github.com/PedroM-K/Shadowrun-Anarchy-Cloud).
